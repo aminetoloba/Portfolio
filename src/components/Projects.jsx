@@ -84,7 +84,7 @@ const ProjectCard = ({ title, imageUrl, githubUrl, description, screenshots }) =
               {screenshots.map((src, index) => (
                 <img
                   key={`${src}-${index}`}
-                  src={src}
+                  src={`${process.env.PUBLIC_URL}${src}`}
                   alt={`Capture ${index + 1} du projet ${title}`}
                   loading="lazy"
                   className={`mx-auto rounded-lg border border-slate-100 ${
